@@ -29,7 +29,7 @@ This wiki serves as the central hub for all documentation related to the PGMitra
 
 **For Contributors:**
 
-[Contributing](https://www.google.com/url?sa=E&q=Contributing) - Guidelines for contributing to the project.
+[Contributing](https://github.com/Amar3x3/PGMitraBackend/wiki/Contributing) - Guidelines for contributing to the project.
 
 [Roadmap & Future Enhancements](https://www.google.com/url?sa=E&q=Roadmap-and-Future-Enhancements) - See what's next for PGMitra.
 
