@@ -13,4 +13,4 @@ This wiki serves as the central hub for all documentation related to the PGMitra
 
 **For Users & Property Managers:**
 
-[User Guide](https://github.com/Amar3x3/PGMitraBackend/wiki/API-References) - Learn about the application's features and how to use them.
+[User Guide](https://github.com/Amar3x3/PGMitraBackend/wiki/User-Guide) - Learn about the application's features and how to use them.
