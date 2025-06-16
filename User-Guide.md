@@ -19,26 +19,26 @@ The main landing page after logging in. It provides a visual summary of key stat
 Total Occupancy vs. Capacity
 Summary of Payments Received
 Quick links to other management modules.
-**### 👥 Member (Tenant) Management (/members)**
+### **👥 Member (Tenant) Management (/members)**
 This module allows owners to manage all tenant information.
 View & Search: See a list of all tenants and search for specific individuals.
 Profile Details: View a tenant's profile, including their contact information and assigned room.
 Payment History: Get a quick preview of a tenant's payment history.
-**### 🏘️ Room Management (/rooms)**
+### **🏘️ Room Management (/rooms)**
 Manage all the rooms within your PG property.
 Room Overview: A dashboard showing all rooms with their capacity, rent, and current occupancy status (e.g., "Available," "Full").
 Add/Edit Rooms: Easily add new rooms or edit details of existing ones, such as rent amount and capacity.
 Assign/Unassign Tenants: Functionality to link a tenant to a specific room or remove them.
-**### 💸 Payment Tracking (/payments)**
+### **💸 Payment Tracking (/payments)**
 A centralized place to track all financial transactions.
 Rent Requests: Owners can generate and send rent requests to tenants.
 Payment History: View a complete history of all payments received, including who paid, how much, and when.
 Automated Reminders: The system automatically sends email reminders for due and overdue payments.
-**### 📣 Announcements & Communication**
+### **📣 Announcements & Communication**
 Owners can post announcements that are visible to all tenants of a specific property. This is great for maintenance alerts, events, or general notices.
-**### 🍽️ Dining Menu Management**
+###**🍽️ Dining Menu Management**
 Owners can set and update the daily dining menu (breakfast, lunch, dinner).
 Tenants can view the menu for the current day or any upcoming date.
-**### 💬 Feedback & Support**
+###**💬 Feedback & Support**
 Tenants can submit feedback or complaints through the system.
 This creates a trackable record, allowing owners to address issues systematically.
