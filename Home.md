@@ -17,22 +17,14 @@ This wiki serves as the central hub for all documentation related to the PGMitra
 
 ****For Developers:****
 
-[Developer Setup Guide](https://www.google.com/url?sa=E&q=Developer-Setup-Guide) - Instructions to get the project running locally.
+[Developer Setup Guide](https://github.com/Amar3x3/PGMitraBackend/wiki/Developer-Setup-Guide) - Instructions to get the project running locally.
 
-[Architecture Overview](https://www.google.com/url?sa=E&q=Architecture-Overview) - A high-level look at the project's architecture.
+[Architecture Overview](https://github.com/Amar3x3/PGMitraBackend/wiki/Architecture-Overview) - A high-level look at the project's architecture.
 
-[Frontend Deep Dive](https://www.google.com/url?sa=E&q=Frontend-Deep-Dive) - Details about the React application.
+[Frontend Deep Dive](https://github.com/Amar3x3/PGMitraBackend/wiki/Frontend-Deep-Dive) - Details about the React application.
 
-[Backend Deep Dive](https://www.google.com/url?sa=E&q=Backend-Deep-Dive) - Details about the Spring Boot application.
+[Backend Deep Dive](https://github.com/Amar3x3/PGMitraBackend/wiki/Backend-Deep-Dive) - Details about the Spring Boot application.
 
-[API Reference](https://www.google.com/url?sa=E&q=API-Reference) - Documentation for the backend REST API.For Developers:
+[API Reference](https://github.com/Amar3x3/PGMitraBackend/wiki/API-References) - Documentation for the backend REST API.For Developers:
 
-[Developer Setup Guide](https://www.google.com/url?sa=E&q=Developer-Setup-Guide) - Instructions to get the project running locally.
 
-[Architecture Overview](https://www.google.com/url?sa=E&q=Architecture-Overview) - A high-level look at the project's architecture.
-
-[Frontend Deep Dive](https://www.google.com/url?sa=E&q=Frontend-Deep-Dive) - Details about the React application.
-
-[Backend Deep Dive](https://www.google.com/url?sa=E&q=Backend-Deep-Dive) - Details about the Spring Boot application.
-
-[API Reference](https://www.google.com/url?sa=E&q=API-Reference) - Documentation for the backend REST API.
