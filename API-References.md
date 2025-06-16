@@ -20,58 +20,58 @@ You can obtain a token by calling the /api/auth/login endpoint.
 
 ## Authentication Endpoints
 
-POST /api/auth/owner/register
+**POST** /api/auth/owner/register
 
 Registers a new property owner.
 
-Body: { "name": "...", "email": "...", "password": "..." }
+**Body**: { "name": "...", "email": "...", "password": "..." }
 
-POST /api/auth/tenant/register
+**POST** /api/auth/tenant/register
 
 Registers a new tenant.
 
-Body: { "name": "...", "email": "...", "password": "..." }
+**Body**: { "name": "...", "email": "...", "password": "..." }
 
-POST /api/auth/login
+**POST** /api/auth/login
 
 Authenticates a user and returns a JWT.
 
-Body: { "email": "...", "password": "..." }
+**Body**: { "email": "...", "password": "..." }
 
-Response: { "accessToken": "...", "refreshToken": "..." }
+**Response**: { "accessToken": "...", "refreshToken": "..." }
 
 ## Room Management Endpoints (Owner-only)
 
-POST /api/rooms
+**POST** /api/rooms
 
 Adds a new room to a property.
 
-Requires: ROLE_OWNER
+**Requires**: ROLE_OWNER
 
-GET /api/rooms
+**GET** /api/rooms
 
 Retrieves a list of all rooms for the owner's property.
 
-Requires: ROLE_OWNER
+**Requires**: ROLE_OWNER
 
-PUT /api/rooms/{roomId}
+**PUT** /api/rooms/{roomId}
 
 Updates the details of a specific room.
 
-Requires: ROLE_OWNER
+**Requires**: ROLE_OWNER
 
 ## Tenant Management Endpoints (Owner-only)
 
-GET /api/tenants
+**GET** /api/tenants
 
 Retrieves a list of all tenants in the owner's property.
 
-Requires: ROLE_OWNER
+**Requires**: ROLE_OWNER
 
-POST /api/tenants/{tenantId}/assign-room/{roomId}
+**POST** /api/tenants/{tenantId}/assign-room/{roomId}
 
 Assigns a tenant to a room.
 
-Requires: ROLE_OWNER
+**Requires**: ROLE_OWNER
 
 (This is a sample list. The full list of endpoints can be found by examining the @RequestMapping annotations in the controller package of the backend source code.)
