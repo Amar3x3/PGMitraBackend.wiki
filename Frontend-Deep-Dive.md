@@ -2,24 +2,43 @@
 This section provides a detailed look into the structure and key concepts of the React frontend application.
 
 Project Structure
+
 `PGMitraFrontend/`
+
 `├── public/`
+
 `│   ├── assets/            # Static images, logos`
+
 `│   └── avatars/           # Placeholder user avatars`
+
 `├── src/`
+
 `│   ├── components/        # Reusable UI components`
+
 `│   │   ├── Login.js`
+
 `│   │   ├── Register.js`
+
 `│   │   ├── MyPG.js        # The main dashboard view`
+
 `│   │   ├── Members.js     # Component for listing tenants`
+
 `│   │   ├── MemberProfile.js`
+
 `│   │   ├── Payments.js`
+
 `│   │   ├── RoomDetails.js`
+
 `│   │   └── SplashScreen.js`
+
 `│   ├── App.js             # Main application component and router setup`
+
 `│   ├── App.css            # Global styles`
+
 `│   ├── index.js           # Application entry point`
+
 `│   └── ...`
+
 `└── package.json           # Project dependencies and scripts`
 
 Key Components
