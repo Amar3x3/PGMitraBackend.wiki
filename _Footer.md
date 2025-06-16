@@ -1,5 +1,6 @@
 # Welcome to the PGMitra Wiki
 PGMitra is a full-stack application designed to streamline the management of Paying Guest (PG) accommodations. It provides a comprehensive solution for property owners to manage their properties, rooms, tenants, and financials, while offering tenants a clear and easy-to-use interface.
+
 This system is composed of two main parts:
 PGMitraFrontend: A modern and responsive user interface built with React.js.
 PGMitraBackend: A robust and secure REST API powered by Java and Spring Boot.
