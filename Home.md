@@ -25,6 +25,11 @@ This wiki serves as the central hub for all documentation related to the PGMitra
 
 [Backend Deep Dive](https://github.com/Amar3x3/PGMitraBackend/wiki/Backend-Deep-Dive) - Details about the Spring Boot application.
 
-[API Reference](https://github.com/Amar3x3/PGMitraBackend/wiki/API-References) - Documentation for the backend REST API.For Developers:
+[API Reference](https://github.com/Amar3x3/PGMitraBackend/wiki/API-References) - Documentation for the backend REST API.
 
+**For Contributors:**
+
+[Contributing](https://www.google.com/url?sa=E&q=Contributing) - Guidelines for contributing to the project.
+
+[Roadmap & Future Enhancements](https://www.google.com/url?sa=E&q=Roadmap-and-Future-Enhancements) - See what's next for PGMitra.
 
